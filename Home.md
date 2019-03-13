@@ -8,7 +8,7 @@ Welcome to the Vue-Native wiki!
 - Vue.js 란 무엇인가?
 3. 시작하기
 - 시작하기
-4. Declarative Rendering
+4. 선언적 렌더링
 5. Basic Components
 6. Conditionals and Loops
 7. Composing with components
