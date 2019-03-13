@@ -1,9 +1,11 @@
 Welcome to the Vue-Native wiki!
 
-1. Installation
-- Setup with Vue Native Cli
-- Setup with React Native
-2. Introduction
+1. 설치
+- Vue Native Cli로 설정
+- React Native로 설정
+2. 소개
+- Vue Native 란 무엇인가?
+- Vue.js 란 무엇인가?
 3. Getting Started
 4. Declarative Rendering
 5. Basic Components
