@@ -6,7 +6,8 @@ Welcome to the Vue-Native wiki!
 2. 소개
 - Vue Native 란 무엇인가?
 - Vue.js 란 무엇인가?
-3. Getting Started
+3. 시작하기
+- 시작하기
 4. Declarative Rendering
 5. Basic Components
 6. Conditionals and Loops
