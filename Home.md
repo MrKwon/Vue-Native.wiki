@@ -23,8 +23,8 @@ Welcome to the Vue-Native wiki!
 - 스위치 (Switch)
 - 터쳐블오패시티 (TouchableOpacity)
 - 웹뷰 (WebView)
-- 추가 세부 (Further Details)
-6. Conditionals and Loops
+- 추가 세부 사항 (Further Details)
+6. 조건문과 반복문
 7. Composing with components
 8. Handling user input
 9. Animations
