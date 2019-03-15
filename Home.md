@@ -25,6 +25,10 @@ Welcome to the Vue-Native wiki!
 - 웹뷰 (WebView)
 - 추가 세부 사항 (Further Details)
 6. 조건문과 반복문
+- v-if
+- v-else
+- v-show
+- v-for
 7. Composing with components
 8. Handling user input
 9. Animations
